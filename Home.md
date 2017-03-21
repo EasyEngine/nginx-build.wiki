@@ -35,7 +35,7 @@ export DEBFULLNAME="rtCamp"
 
 7. Run the script with the _latest **stable** release_ and **your email id**.
 ```bash
-bash ppa.sh nginx 1.10.3 easyengine@rtcamp.com
+bash ppa.sh nginx 1.10.3 easyengine@example.com
 ```
 
 8. At the end of the script’s run, you will find the **CHANGELOG** open in vim.
@@ -45,7 +45,7 @@ bash ppa.sh nginx 1.10.3 easyengine@rtcamp.com
 
     * Update version to 1.10.3
 
-    -- rtCamp <easyengine@rtcamp.com>  Sat, 04 Feb 2017 03:05:53 +0530
+    -- rtCamp <easyengine@example.com>  Sat, 04 Feb 2017 03:05:53 +0530
     ```
     This revision number of the build in bold has to be changed to build it
     successfully.  
