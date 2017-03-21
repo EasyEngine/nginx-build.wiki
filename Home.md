@@ -9,14 +9,13 @@ cd ~/nginx-build
 docker run --name=nginx-build -dit -v $PWD:/root/data rtcamp/nginx-build bash
 ```
 
-2. Copy the GPG keys(both public and private) to `~/nginx-build`.
-(Contact @rahul286 for GPG keys).
+2. Copy the GPG keys(both public and private) to `~/nginx-build` and if you don't have one, you can check [here](https://github.com/EasyEngine/nginx-build/wiki/Generating-GPG-Keys), how to create one. 
 
 3. Enter the container.
 ```bash
 docker exec -it nginx-build bash
 ```
-4. Import the your GPG keys and if you don't have one, you can check [here](https://github.com/EasyEngine/nginx-build/wiki/Generating-GPG-Keys), how to create one. 
+4. Import the your GPG keys.
 ```bash
 cd /root/data/
 gpg --import public.key
@@ -31,12 +30,12 @@ cd nginx-build
 
 6. Set **your name** as the Package Maintainer.
 ```bash
-export DEBFULLNAME="Mriyam Tamuli"
+export DEBFULLNAME="rtCamp"
 ```
 
 7. Run the script with the _latest **stable** release_ and **your email id**.
 ```bash
-bash ppa.sh nginx 1.10.3 mbtamuli@gmail.com
+bash ppa.sh nginx 1.10.3 easyengine@rtcamp.com
 ```
 
 8. At the end of the script’s run, you will find the **CHANGELOG** open in vim.
@@ -46,7 +45,7 @@ bash ppa.sh nginx 1.10.3 mbtamuli@gmail.com
 
     * Update version to 1.10.3
 
-    -- Mriyam Tamuli <mbtamuli@gmail.com>  Sat, 04 Feb 2017 03:05:53 +0530
+    -- rtCamp <easyengine@rtcamp.com>  Sat, 04 Feb 2017 03:05:53 +0530
     ```
     This revision number of the build in bold has to be changed to build it
     successfully.  
@@ -66,15 +65,15 @@ debuild -S -sa -k$(echo $GPGKEY)
 ```
 You will be asked for a password. Get the password for the GPG key.
 
-11. Checkout the repository.
+11. Checkout the repository. If you don't have a repository, go to [Opensuse Build Service](https://build.opensuse.org), and create one
 ```bash
 cd ~
-osc co home:mbtamuli:EasyEngine
+osc co home:rtcamp:EasyEngine
 ```
 
 12. Remove the current files from the nginx repo.
 ```bash
-cd home:mbtamuli:EasyEngine/nginx
+cd home:rtcamp:EasyEngine/nginx
 osc rm *
 ```
 
