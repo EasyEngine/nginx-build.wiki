@@ -70,12 +70,13 @@ You will be asked for a password. Get the password for the GPG key.
 11. Checkout the repository. If you don't have a repository, go to [Opensuse Build Service](https://build.opensuse.org), and create one
 ```bash
 cd ~
-osc co home:rtcamp:EasyEngine
+osc co home:rtCamp:EasyEngine
 ```
+*Warnging*: The repository name is case sensitive.
 
 12. Remove the current files from the nginx repo.
 ```bash
-cd home:rtcamp:EasyEngine/nginx
+cd home:rtCamp:EasyEngine/nginx
 osc rm *
 ```
 
