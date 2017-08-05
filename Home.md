@@ -63,9 +63,9 @@ cd ~/PPA/nginx/nginx-1.10.3
 
 10. Start the packaging with the GPG keys that you have exported. If in doubt about GPGKEY, you can check [this page.](https://github.com/EasyEngine/nginx-build/wiki/Generating-GPG-Keys)
 ```bash
-debuild -S -sa -k$(echo $GPGKEY)
+debuild -S -sa -k88649AAD
 ```
-You will be asked for a password. Get the password for the GPG key.
+This is the key ID for rtCamp's GPG key. You will be asked for a password. Get the password for the GPG key.
 
 11. Checkout the repository. If you don't have a repository, go to [Opensuse Build Service](https://build.opensuse.org), and create one
 ```bash
