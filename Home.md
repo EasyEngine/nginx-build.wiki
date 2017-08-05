@@ -72,7 +72,7 @@ You will be asked for a password. Get the password for the GPG key.
 cd ~
 osc co home:rtCamp:EasyEngine
 ```
-*Warnging*: The repository name is case sensitive.
+**Warning**: The repository name is case sensitive.
 
 12. Remove the current files from the nginx repo.
 ```bash
