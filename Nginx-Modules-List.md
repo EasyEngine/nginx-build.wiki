@@ -1,6 +1,7 @@
 Spreadsheet - https://docs.google.com/spreadsheets/d/1cNIX6vmar9q7ci6_lXrM_pEsOyc1GrCzfXOiMdpf7Gg/edit#gid=0
 
-```--with-debug 
+```
+--with-debug 
 --with-pcre-jit 
 --with-ipv6 
 --with-http_ssl_module 
@@ -28,4 +29,5 @@ Spreadsheet - https://docs.google.com/spreadsheets/d/1cNIX6vmar9q7ci6_lXrM_pEsOy
 --add-module=/usr/src/packages/BUILD/debian/modules/HttpRedisModule 
 --add-module=/usr/src/packages/BUILD/debian/modules/redis2-nginx-module 
 --add-module=/usr/src/packages/BUILD/debian/modules/ngx_devel_kit 
---add-module=/usr/src/packages/BUILD/debian/modules/set-misc-nginx-module```
+--add-module=/usr/src/packages/BUILD/debian/modules/set-misc-nginx-module
+```
