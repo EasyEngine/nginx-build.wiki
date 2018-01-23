@@ -85,7 +85,7 @@ directory. Only the files you already see [here](https://build.opensuse.org/pack
 will be necessary.  
 Copy the files from `~/PPA/nginx` to `~/home:rtCamp:EasyEngine`.
 ```bash
-rsync -avzP --exclude="modules" --exclude="nginx-1.10.3" ~/PPA/nginx ~/home:mbtamuli:EasyEngine/nginx/
+rsync -avzP --exclude="modules" --exclude="nginx-1.10.3" ~/PPA/nginx ~/home:rtCamp:EasyEngine/nginx/
 ```
 
 14. Add the new files to the repo.
